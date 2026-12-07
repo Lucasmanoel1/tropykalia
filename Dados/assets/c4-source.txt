@@ -1,0 +1,5 @@
+C4 original do CS2: panorama/images/icons/equipment/c4.vsvg_c, extraído como SVG.
+Arquivo: https://raw.githubusercontent.com/Juknum/counter-strike-icons/main/cs2/panorama/images/icons/equipment/c4.svg
+Repositório de extração: https://github.com/Juknum/counter-strike-icons
+Autoria do asset: Valve Corporation. A cópia não atribui licença própria ao desenho da Valve.
+PNG branco com transparência (128x128) gerado localmente a partir do path original com tools/render-c4.ps1.
